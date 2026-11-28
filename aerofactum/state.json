@@ -2644,10 +2644,11 @@
         "license": "cc0",
         "matched_query": "commercial airliner aircraft"
       },
-      "updated_at": "2026-11-28T21:03:19.541038+00:00",
+      "updated_at": "2026-11-28T21:03:20.979763+00:00",
       "share_to_feed": true,
       "reel_id": "18108675439997481",
-      "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/a325c245f38e4f03d1643e90e23b492b89c70ab3/aerofactum_assets/media/AD-315-77adf69df7f7a114.mp4"
+      "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/a325c245f38e4f03d1643e90e23b492b89c70ab3/aerofactum_assets/media/AD-315-77adf69df7f7a114.mp4",
+      "story": "enviando"
     }
   }
 }
