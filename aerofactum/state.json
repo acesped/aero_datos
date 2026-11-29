@@ -2704,6 +2704,19 @@
       "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/3ec4a8302008b3cf61c5e9cb04e041b3c138a9b2/aerofactum_assets/media/AD-123-0d01fa692fdd2331.mp4",
       "story": "publicado",
       "story_id": "18650269450034055"
+    },
+    "AD-245": {
+      "reel": "enviando",
+      "image": {
+        "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/MIT_and_Aurora_D8_wide_body_passenger_aircraft_concept_2010.jpg/1920px-MIT_and_Aurora_D8_wide_body_passenger_aircraft_concept_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "photo_source": "https://commons.wikimedia.org/wiki/File:MIT_and_Aurora_D8_wide_body_passenger_aircraft_concept_2010.jpg",
+        "photo_sha256": "e8014cec0ad006eed9563e49fa696c7b20d97d75ac3a7bb709e7feb7ae474aa0",
+        "photo_dhash": "170f199e2ff9f0f1",
+        "title": "File:MIT and Aurora D8 wide body passenger aircraft concept 2010.jpg",
+        "license": "publicdomain",
+        "matched_query": "Boeing passenger airplane"
+      },
+      "updated_at": "2026-11-29T21:01:50.147391+00:00"
     }
   }
 }
