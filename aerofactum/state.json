@@ -2716,11 +2716,12 @@
         "license": "publicdomain",
         "matched_query": "Boeing passenger airplane"
       },
-      "updated_at": "2026-11-29T21:02:20.414417+00:00",
+      "updated_at": "2026-11-29T21:03:18.720200+00:00",
       "share_to_feed": true,
       "reel_id": "18121586450091403",
       "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/669862dffed116bc138e7515756e610b7e61d020/aerofactum_assets/media/AD-245-da6ce98795e73708.mp4",
-      "story": "enviando"
+      "story": "publicado",
+      "story_id": "18225258217345101"
     }
   }
 }
