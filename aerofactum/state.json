@@ -2688,7 +2688,7 @@
       "story_id": "18013308722776735"
     },
     "AD-123": {
-      "reel": "enviando",
+      "reel": "publicado",
       "image": {
         "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/EC-LVV_Vueling_Airbus_A320-232%28WL%29_takeoff_from_Polderbaan%2C_Schiphol_%28AMS_-_EHAM%29%2C_pic2.JPG/1280px-EC-LVV_Vueling_Airbus_A320-232%28WL%29_takeoff_from_Polderbaan%2C_Schiphol_%28AMS_-_EHAM%29%2C_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "photo_source": "https://commons.wikimedia.org/wiki/File:EC-LVV_Vueling_Airbus_A320-232(WL)_takeoff_from_Polderbaan,_Schiphol_(AMS_-_EHAM),_pic2.JPG",
@@ -2698,7 +2698,10 @@
         "license": "cc0",
         "matched_query": "Airbus aircraft takeoff"
       },
-      "updated_at": "2026-11-29T15:02:51.884340+00:00"
+      "updated_at": "2026-11-29T15:03:32.234535+00:00",
+      "share_to_feed": true,
+      "reel_id": "18108717311197747",
+      "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/3ec4a8302008b3cf61c5e9cb04e041b3c138a9b2/aerofactum_assets/media/AD-123-0d01fa692fdd2331.mp4"
     }
   }
 }
