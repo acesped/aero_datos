@@ -2778,7 +2778,7 @@
       "story_id": "18143970097550944"
     },
     "AD-367": {
-      "reel": "enviando",
+      "reel": "publicado",
       "image": {
         "photo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/G-EZDP_-_Airbus_A319-111_-_EasyJet_takeoff_from_Schiphol_pic1.JPG/1920px-G-EZDP_-_Airbus_A319-111_-_EasyJet_takeoff_from_Schiphol_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
         "photo_source": "https://commons.wikimedia.org/wiki/File:G-EZDP_-_Airbus_A319-111_-_EasyJet_takeoff_from_Schiphol_pic1.JPG",
@@ -2788,7 +2788,10 @@
         "license": "publicdomain",
         "matched_query": "Airbus aircraft takeoff"
       },
-      "updated_at": "2026-11-30T21:02:31.168271+00:00"
+      "updated_at": "2026-11-30T21:03:10.212114+00:00",
+      "share_to_feed": true,
+      "reel_id": "18064607402549846",
+      "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/d20f84e6ac9909c152bba507a066546698719b90/aerofactum_assets/media/AD-367-807bc282d64adff1.mp4"
     }
   }
 }
