@@ -2788,10 +2788,11 @@
         "license": "publicdomain",
         "matched_query": "Airbus aircraft takeoff"
       },
-      "updated_at": "2026-11-30T21:03:10.212114+00:00",
+      "updated_at": "2026-11-30T21:03:11.440754+00:00",
       "share_to_feed": true,
       "reel_id": "18064607402549846",
-      "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/d20f84e6ac9909c152bba507a066546698719b90/aerofactum_assets/media/AD-367-807bc282d64adff1.mp4"
+      "video_url": "https://raw.githubusercontent.com/acesped/aero_datos/d20f84e6ac9909c152bba507a066546698719b90/aerofactum_assets/media/AD-367-807bc282d64adff1.mp4",
+      "story": "enviando"
     }
   }
 }
